@@ -1,0 +1,25 @@
+package com.aoc26.util;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+public class StringInputParser {
+
+    public static List<Integer> parseToIntList(String path) {
+        List<Integer> nums = new ArrayList<>();
+
+        try (var stream = StringInputParser.class.getResourceAsStream(path)) {
+            assert stream != null;
+            try (var scanner = new Scanner(stream)) {
+                while (scanner.hasNextLine()) {
+                    nums.add(Integer.parseInt(scanner.nextLine()));
+                }
+            }
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+
+        return nums;
+    }
+}
