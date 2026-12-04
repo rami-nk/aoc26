@@ -33,4 +33,21 @@ public class StringInputParser {
             throw new RuntimeException(e);
         }
     }
+
+    public static List<String> parseToStringList(String path) {
+        List<String> strings = new ArrayList<>();
+
+        try (var stream = StringInputParser.class.getResourceAsStream(path)) {
+            assert stream != null;
+            try (var scanner = new Scanner(stream)) {
+                while (scanner.hasNextLine()) {
+                    strings.add(scanner.nextLine());
+                }
+            }
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+
+        return strings;
+    }
 }
