@@ -22,4 +22,15 @@ public class StringInputParser {
 
         return nums;
     }
+
+    public static String parseToString(String path) {
+        try (var stream = StringInputParser.class.getResourceAsStream(path)) {
+            assert stream != null;
+            try (var scanner = new Scanner(stream)) {
+                return scanner.nextLine();
+            }
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+    }
 }
