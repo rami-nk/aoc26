@@ -2,6 +2,7 @@ package com.aoc26;
 
 import com.aoc26.day3.FoggyForest;
 import com.aoc26.day4.PerilousPier;
+import com.aoc26.day5.RhythmicFactory;
 
 public class Main {
     public static void main(String[] args) {
@@ -15,6 +16,9 @@ public class Main {
         //FoggyForest.solve();
 
         // day4
-        PerilousPier.solve();
+        // PerilousPier.solve();
+
+        // day5
+        RhythmicFactory.solve();
     }
 }
