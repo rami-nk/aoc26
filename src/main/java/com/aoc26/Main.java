@@ -5,6 +5,7 @@ import com.aoc26.day4.PerilousPier;
 import com.aoc26.day5.RhythmicFactory;
 import com.aoc26.day6.ObscuredAirfield;
 import com.aoc26.day7.LavaFlows;
+import com.aoc26.day8.WordPass;
 
 public class Main {
     public static void main(String[] args) {
@@ -27,6 +28,9 @@ public class Main {
         // ObscuredAirfield.solve();
 
         // day7
-        LavaFlows.solve();
+        // LavaFlows.solve();
+
+        // day8
+        WordPass.solve();
     }
 }
