@@ -23,7 +23,7 @@ public class StringInputParser {
         return nums;
     }
 
-    public static String parseToString(String path) {
+    public static String parseLineToString(String path) {
         try (var stream = StringInputParser.class.getResourceAsStream(path)) {
             assert stream != null;
             try (var scanner = new Scanner(stream)) {
@@ -32,6 +32,21 @@ public class StringInputParser {
         } catch (Exception e) {
             throw new RuntimeException(e);
         }
+    }
+
+    public static String parseToString(String path) {
+        StringBuilder sb = new StringBuilder();
+        try (var stream = StringInputParser.class.getResourceAsStream(path)) {
+            assert stream != null;
+            try (var scanner = new Scanner(stream)) {
+                while (scanner.hasNextLine()) {
+                    sb.append(scanner.nextLine()).append("\n");
+                }
+            }
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
+        return sb.toString();
     }
 
     public static List<String> parseToStringList(String path) {

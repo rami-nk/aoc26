@@ -58,7 +58,7 @@ public class FulminatingFarmland {
     }
 
     public static void solve() {
-        String program= StringInputParser.parseToString(PATH);
+        String program= StringInputParser.parseLineToString(PATH);
 
         var distance = getDistance(program);
 

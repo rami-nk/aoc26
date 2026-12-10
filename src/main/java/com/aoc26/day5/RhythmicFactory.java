@@ -120,7 +120,7 @@ public class RhythmicFactory {
     }
 
     public static void solve() {
-        String input = StringInputParser.parseToString(PATH);
+        String input = StringInputParser.parseLineToString(PATH);
         List<String> buttons = List.of(input.split(" "));
 
         System.out.println("Part 1: " + solvePart1(buttons));
