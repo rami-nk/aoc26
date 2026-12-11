@@ -1,5 +1,6 @@
 package com.aoc26;
 
+import com.aoc26.day10.IcyExpanse;
 import com.aoc26.day9.PeacefulParlor;
 
 import java.util.*;
@@ -31,6 +32,9 @@ public class Main {
         // WordPass.solve();
 
         // day9
-        PeacefulParlor.solve();
+        // PeacefulParlor.solve();
+
+        // day10
+        IcyExpanse.solve();
     }
 }
